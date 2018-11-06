@@ -19,7 +19,7 @@
 **Websites**:
 
 * gevosoft.ml
-* wiki.gevosoft.ml
+* gevosoftwiki.ml
 * gevosoftblog.wordpress.com
 * hostsource.ml
 
