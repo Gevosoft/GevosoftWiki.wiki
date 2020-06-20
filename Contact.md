@@ -17,7 +17,7 @@
 * gevosoft.com
 * blog.gevosoft.com
 * hostsource.ml
-* bulletjournal.gevosoft.com
+* journal-companion.gevosoft.com
 
 **Other Pages:**
 * Google Play Developer Page : [Gevosoft](https://play.google.com/store/apps/dev?id=7863999736883684688&hl=en)
